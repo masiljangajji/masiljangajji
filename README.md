@@ -39,6 +39,6 @@ LLM services and Spring Data
 ---
 
 ### ✍️ Latest Posts
+- <a href=https://codestudy.org/go-where-the-traffic-is>[백엔드 개발자 채용] 대규모 트래픽 처리 경험자 우대</a> · <a href=https://codestudy.org/en/go-where-the-traffic-is>EN</a> · <a href=https://codestudy.org/zh/go-where-the-traffic-is>中文</a> · <a href=https://codestudy.org/ja/go-where-the-traffic-is>日本語</a></br>
 - <a href=https://codestudy.org/open-source-in-the-ai-era>오픈소스 기여, 딸깍으로 해도 되나요?</a> · <a href=https://codestudy.org/en/open-source-in-the-ai-era>EN</a> · <a href=https://codestudy.org/zh/open-source-in-the-ai-era>中文</a> · <a href=https://codestudy.org/ja/open-source-in-the-ai-era>日本語</a></br>
 - <a href=https://codestudy.org/jjwt-duplicate-json-keys>이 이슈는 2023년 12월에 시작되었으며...[더 보기]</a> · <a href=https://codestudy.org/en/jjwt-duplicate-json-keys>EN</a> · <a href=https://codestudy.org/zh/jjwt-duplicate-json-keys>中文</a> · <a href=https://codestudy.org/ja/jjwt-duplicate-json-keys>日本語</a></br>
-- <a href=https://codestudy.org/prompt-to-harness-engineering>AI 시대, 개발은 어떻게 바뀌는가</a> · <a href=https://codestudy.org/en/prompt-to-harness-engineering>EN</a> · <a href=https://codestudy.org/zh/prompt-to-harness-engineering>中文</a> · <a href=https://codestudy.org/ja/prompt-to-harness-engineering>日本語</a></br>
