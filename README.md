@@ -5,6 +5,9 @@
 
 ### 🌍 Opensource Contribution
 
+- **Harness SDK**
+  - **[Commit: Retry a `tool_use` stop with no `toolUse` block, then raise (d2c9f98)](https://github.com/strands-agents/harness-sdk/commit/d2c9f984016dcbfd17e1a29292d428165c3f4774)**
+  - **[Issue: `tool_use` stop with no `toolUse` blocks breaks the next request #5144](https://github.com/strands-agents/harness-sdk/issues/5144)**
 - **SQLGlot**
   - **[perf(athena): avoid tokenizing DML twice [CLAUDE] #8709](https://github.com/tobymao/sqlglot/pull/8709)**
   - **[fix(athena): route by each engine's rules when the combined tokenizer fails [CLAUDE] #8629](https://github.com/tobymao/sqlglot/pull/8629)**
@@ -33,7 +36,6 @@ LLM services and Spring Data
 - **Spring AI**
   - **[Bind `NOT` tighter than `AND` and `OR` in filter expressions #6818](https://github.com/spring-projects/spring-ai/pull/6818)**
 - **Harness SDK**
-  - **[fix(streaming): end the turn when tool_use carries no toolUse blocks #5145](https://github.com/strands-agents/harness-sdk/pull/5145)**
   - **[feat(bedrock): report cache write tokens split by cache TTL #5258](https://github.com/strands-agents/harness-sdk/pull/5258)**
 
 ---
