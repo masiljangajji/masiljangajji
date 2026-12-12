@@ -6,7 +6,8 @@
 ### 🌍 Opensource Contribution
 
 - **Harness SDK**
-  - **[feat(bedrock): report cache write tokens split by cache TTL #5258](https://github.com/strands-agents/harness-sdk/pull/5258)**
+  - **[Commit: Report cache write tokens split by cache TTL (226d5c3)](https://github.com/strands-agents/harness-sdk/pull/5258/commits/226d5c32443b55978f83abb3510a908dad6fb7fd)**
+  - **[Issue: Report cache write tokens split by TTL in Usage #5257](https://github.com/strands-agents/harness-sdk/issues/5257)**
   - **[Commit: Retry a `tool_use` stop with no `toolUse` block, then raise (d2c9f98)](https://github.com/strands-agents/harness-sdk/commit/d2c9f984016dcbfd17e1a29292d428165c3f4774)**
   - **[Issue: `tool_use` stop with no `toolUse` blocks breaks the next request #5144](https://github.com/strands-agents/harness-sdk/issues/5144)**
 - **SQLGlot**
