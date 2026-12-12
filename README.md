@@ -6,6 +6,7 @@
 ### 🌍 Opensource Contribution
 
 - **Harness SDK**
+  - **[feat(bedrock): report cache write tokens split by cache TTL #5258](https://github.com/strands-agents/harness-sdk/pull/5258)**
   - **[Commit: Retry a `tool_use` stop with no `toolUse` block, then raise (d2c9f98)](https://github.com/strands-agents/harness-sdk/commit/d2c9f984016dcbfd17e1a29292d428165c3f4774)**
   - **[Issue: `tool_use` stop with no `toolUse` blocks breaks the next request #5144](https://github.com/strands-agents/harness-sdk/issues/5144)**
 - **SQLGlot**
@@ -35,8 +36,6 @@ LLM services and Spring Data
   - **[GH-4103 - Use TypeScanner to scan for initial entities. #5231](https://github.com/spring-projects/spring-data-mongodb/pull/5231)**
 - **Spring AI**
   - **[Bind `NOT` tighter than `AND` and `OR` in filter expressions #6818](https://github.com/spring-projects/spring-ai/pull/6818)**
-- **Harness SDK**
-  - **[feat(bedrock): report cache write tokens split by cache TTL #5258](https://github.com/strands-agents/harness-sdk/pull/5258)**
 
 ---
 
